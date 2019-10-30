@@ -1,0 +1,1 @@
+All data on Stolica will be stored locally on the Device. No data is shared online. 
